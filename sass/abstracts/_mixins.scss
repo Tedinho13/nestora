@@ -1,0 +1,13 @@
+@mixin flexCenter {
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+@mixin boxShadow {
+    box-shadow: 1px 1px 4px #ccc;
+}
+
+@mixin borderFocus {
+    border: 2px solid rgba(0,0,0,.8);
+}

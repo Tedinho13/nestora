@@ -1,0 +1,14 @@
+*, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: "Nunito", sans-serif;
+
+    @media(min-width: 768px) {
+        font-size: clamp(75%, 1.5vw, 100%);
+    }
+}

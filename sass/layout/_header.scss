@@ -1,0 +1,10 @@
+.header {
+    padding: 1rem 2rem 0rem 2rem;
+    background-color: $bgc-color-1;
+
+    @media(min-width: 768px) {
+        display: flex;
+        flex-direction: column;
+        padding: 1rem 2rem 2rem 2rem;
+    }
+}
