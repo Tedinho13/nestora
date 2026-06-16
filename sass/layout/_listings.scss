@@ -1,0 +1,55 @@
+.listings {
+
+    padding-bottom: 2rem;
+
+    &__heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem 2rem 1.5rem 1.5rem;
+
+        @media(min-width: 1024px) {
+            justify-content: flex-start;
+            gap: 1rem;
+            padding-left: 2rem;
+        }
+    }
+
+    &__arrow {
+        @include iconSize;
+
+        &-backward, &-forward {
+            width: 1.2rem;
+            height: 1.2rem;
+        }
+    }
+
+    &__scrolling-group {
+        display: none;
+
+        @media(min-width: 1024px) {
+            display: flex;
+            justify-content: flex-end;
+            flex-grow: 1;
+            gap: .5rem;
+        }
+    }
+}
+
+.listing {
+     padding-left: 1.5rem;
+
+    @media(min-width: 1024px) {
+        padding-right: 2rem;
+        padding-left: 2rem;
+    }
+
+    &__group {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 1.3rem;
+        flex-wrap: nowrap;
+        scrollbar-width: none;
+    }
+}

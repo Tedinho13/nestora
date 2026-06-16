@@ -8,7 +8,15 @@ html {
     font-size: 62.5%;
     font-family: "Nunito", sans-serif;
 
+    @media(min-width: 640px) {
+        font-size: 68.25%;
+    }
+
     @media(min-width: 768px) {
         font-size: clamp(75%, 1.5vw, 100%);
     }
+}
+
+body {
+    scrollbar-gutter: stable;
 }

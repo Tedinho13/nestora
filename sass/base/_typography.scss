@@ -1,0 +1,15 @@
+.heading__primary {
+    font-size: 1.8rem;
+
+    @media(min-width: 1024px) {
+        font-size: 1.4rem;
+    }
+}
+
+.heading__secondary {
+    font-size: 1.4rem;
+
+    @media(min-width: 1024px) {
+        font-size: .9rem;
+    }
+}

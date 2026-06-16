@@ -1,0 +1,14 @@
+.u-icon-box {
+     @include flexCenter;
+        padding: .7rem;
+        background-color: $darker-gray;
+        @include iconInnerStyling;
+
+        &-small {
+                @include flexCenter;
+                background-color: $darker-gray;
+                padding: 0.5rem;
+                @include iconInnerStyling;
+
+        }
+}

@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="/css/main.css">
 </head>
 <body>
+    <!-- HEADER -->
     <header class="header">
         <div class="search-field">
             <input type="text" class="search-field__input" placeholder="Wyszukaj">
@@ -45,11 +46,13 @@
         </li>
         </ul>
 
+        <!-- NAWIGACJA Z KATEGORIAMI -->
+
         <div class="category-nav__buttons">
-            <div class="category-nav__hamburger-icon-box">
+            <div class="u-icon-box">
                 <svg class="category-nav__hamburger-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"  fill="currentColor"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
             </div>
-            <div class="category-nav__hamburger-globe-box">
+            <div class="u-icon-box">
                 <svg class="category-nav__globe-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="M325-111.5q-73-31.5-127.5-86t-86-127.5Q80-398 80-480.5t31.5-155q31.5-72.5 86-127t127.5-86Q398-880 480.5-880t155 31.5q72.5 31.5 127 86t86 127Q880-563 880-480.5T848.5-325q-31.5 73-86 127.5t-127 86Q563-80 480.5-80T325-111.5ZM480-162q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z"/></svg>
             </div>
         </div>
@@ -57,5 +60,471 @@
     </nav>
         
     </header>
+
+    <!-- ZESTAWY -->
+    <main class="listings">
+
+        <section class="listings__section">
+            <div class="listings__heading">
+                <h1 class="heading__primary">Popularne domy w Warszawa:</h1>
+                <div class="u-icon-box-small">
+                    <svg class="listings__arrow"xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg>
+                </div>
+                <div class="listings__scrolling-group">
+                    <div class="u-icon-box-small">
+                        <svg class="listings__arrow-backward" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000000"><path d="M640-80 240-480l400-400 71 71-329 329 329 329-71 71Z"/></svg>
+                    </div>
+                    <div class="u-icon-box-small">
+                        <svg class="listings__arrow-forward" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" fill="#000000"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing">
+
+            <div class="listing__group">
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-1.png" alt="warsaw-house-1">
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            23-25cze <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 587zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.8</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-2.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Pokój w: Wola</h2>
+                        <p class="listing-card__meta">
+                            11-15lip <span class="listing-card__bull">&bull; </span>Gospodarzem jest firma
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 715zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.7</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-3.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Wola</h2>
+                        <p class="listing-card__meta">
+                            22-25sie <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 693zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.9</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-4.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            27-30cze <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 645zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.7</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-5.png" alt="warsaw-house-1">
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            22-26lip <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 512zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.8</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-6.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Pokój w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            24-26sie <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 497zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.6</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-7.png" alt="warsaw-house-1">
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            23-25paź <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 587zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.8</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-8.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            17-20wrz <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 534zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.7</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card listing-card--hidden">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-9.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Pokój w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            17-20sie <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 678zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.9</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card listing-card--hidden">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-10.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            17-20cze <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 644zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.6</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="listings__section">
+            <div class="listings__heading">
+                <h1 class="heading__primary">Popularne domy w Warszawa:</h1>
+                <div class="u-icon-box-small">
+                    <svg class="listings__arrow"xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg>
+                </div>
+                <div class="listings__scrolling-group">
+                    <div class="u-icon-box-small">
+                        <svg class="listings__arrow-backward" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000000"><path d="M640-80 240-480l400-400 71 71-329 329 329 329-71 71Z"/></svg>
+                    </div>
+                    <div class="u-icon-box-small">
+                        <svg class="listings__arrow-forward" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" fill="#000000"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing">
+
+            <div class="listing__group">
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-1.png" alt="warsaw-house-1">
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            23-25cze <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 587zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.8</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-2.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Pokój w: Wola</h2>
+                        <p class="listing-card__meta">
+                            11-15lip <span class="listing-card__bull">&bull; </span>Gospodarzem jest firma
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 715zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.7</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-3.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Wola</h2>
+                        <p class="listing-card__meta">
+                            22-25sie <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 693zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.9</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-4.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            27-30cze <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 645zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.7</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-5.png" alt="warsaw-house-1">
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            22-26lip <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 512zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.8</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-6.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Pokój w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            24-26sie <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 497zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.6</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-7.png" alt="warsaw-house-1">
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            23-25paź <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 587zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.8</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-8.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            17-20wrz <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 534zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.7</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card listing-card--hidden">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-9.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Pokój w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            17-20sie <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 678zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.9</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="listing-card listing-card--hidden">
+                    <div class="listing-card__image-box">
+                        <img class="listing-card__image" src="img/card-image-10.png" alt="warsaw-house-1">
+                        <span class="listing-card__badge">Wybór gości</span>
+                        <svg class="listing-card__favorite" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>
+                    </div>
+                    <div class="listing-card__description">
+                        <h2 class="heading__secondary">Mieszkanie w: Śródmieście</h2>
+                        <p class="listing-card__meta">
+                            17-20cze <span class="listing-card__bull">&bull; </span>Gospodarzem jest osoba prywatna
+                        </p>
+                        <p class="listing-card__info">
+                            Łącznie 644zł  <span class="listing-card__bull">&bull; </span>
+                            <span class="listing-card__rating">
+                                <svg class="listing-card__star" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg>
+                                <span class="listing-card__rating-value">4.6</span>
+                            </span>
+                            
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        
+    </main>
+
 </body>
 </html>
