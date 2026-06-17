@@ -1,14 +1,17 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
 .u-icon-box {
-     @include flexCenter;
+     @include m.flexCenter;
         padding: .7rem;
-        background-color: $darker-gray;
-        @include iconInnerStyling;
+        background-color: v.$darker-gray;
+        @include m.iconInnerStyling;
 
         &-small {
-                @include flexCenter;
-                background-color: $darker-gray;
+                @include m.flexCenter;
+                background-color: v.$darker-gray;
                 padding: 0.5rem;
-                @include iconInnerStyling;
+                @include m.iconInnerStyling;
 
         }
 }

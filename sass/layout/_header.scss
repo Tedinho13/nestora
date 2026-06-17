@@ -1,6 +1,9 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
 .header {
     padding: 1rem 2rem 0rem 2rem;
-    background-color: $bgc-color-1;
+    background-color: v.$bgc-color-1;
 
     @media(min-width: 768px) {
         display: flex;

@@ -1,3 +1,6 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
 .category-nav {
     margin-top: 2rem;
 
@@ -23,6 +26,7 @@
     }
 
     &__list {
+        position: relative;
         display: flex;
         justify-content: space-between;
         gap: 3rem;
@@ -35,6 +39,14 @@
         }
     }
 
+    &__indicator {
+    position: absolute;
+    bottom: 0;
+    height: 3px;
+    background-color: #000;
+    transition: left 0.3s ease, width 0.3s ease;
+    }
+
     &__buttons {
         display: none;
         
@@ -45,7 +57,7 @@
     }
 
     &__hamburger-icon, &__globe-icon {
-        @include iconSize;
+        @include m.iconSize;
     }
 
     &__link {
@@ -59,10 +71,6 @@
         @media(min-width: 768px), (orientation: landscape) and (max-width: 768px) {
         flex-direction: row;
         }
-
-        &--active {
-            border-bottom: 3px solid #000;
-        }
     }
 
     &__badge {
@@ -70,9 +78,9 @@
         top: 0;
         left: 2.3rem;
         padding: 0.3rem .5rem;
-        background-color: $bubble-color;
+        background-color: v.$bubble-color;
         border-radius: 5px;
-        color: $white-color;
+        color: v.$white-color;
 
         @media(min-width: 768px), (orientation: landscape) and (max-width: 768px) {
         top: -1rem;
@@ -85,7 +93,7 @@
 
     &__label {
         font-size: 1.4rem;
-        color: $text-color-1;
+        color: v.$text-color-1;
 
         @media(min-width: 768px) {
             padding-left: .5rem;

@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/main.css">
+    <script defer src="js/script.js"></script>
 </head>
 <body>
     <!-- HEADER -->
@@ -25,26 +26,28 @@
         </div>
           <ul class="category-nav__list">
         <li class="category-nav__item">
-            <a href="#" class="category-nav__link category-nav__link--active">
+            <a href="#" class="category-nav__link category-nav__link--active" data-index="0">
                 <span class="category-nav__icon">🏠</span>
                 <span class="category-nav__label">Domy</span>
             </a>
         </li>
         <li class="category-nav__item">
-            <a href="#" class="category-nav__link">
+            <a href="#" class="category-nav__link" data-index="1">
                 <span class="category-nav__badge">Nowość</span>
                 <span class="category-nav__icon">🎈</span>
                 <span class="category-nav__label">Atrakcje</span>
             </a>
         </li>
         <li class="category-nav__item">
-            <a href="#" class="category-nav__link">
+            <a href="#" class="category-nav__link" data-index="2">
                 <span class="category-nav__badge">Nowość</span>
                 <span class="category-nav__icon">🧁</span>
                 <span class="category-nav__label">Usługi</span>
             </a>
         </li>
+        <span class="category-nav__indicator"></span>
         </ul>
+            
 
         <!-- NAWIGACJA Z KATEGORIAMI -->
 
@@ -71,11 +74,11 @@
                     <svg class="listings__arrow"xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg>
                 </div>
                 <div class="listings__scrolling-group">
-                    <div class="u-icon-box-small">
-                        <svg class="listings__arrow-backward" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000000"><path d="M640-80 240-480l400-400 71 71-329 329 329 329-71 71Z"/></svg>
+                    <div class="u-icon-box-small arrow arrow-backward">
+                        <svg class="listings__arrow-backward " xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000000"><path d="M640-80 240-480l400-400 71 71-329 329 329 329-71 71Z"/></svg>
                     </div>
-                    <div class="u-icon-box-small">
-                        <svg class="listings__arrow-forward" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" fill="#000000"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg>
+                    <div class="u-icon-box-small arrow arrow-forward">
+                        <svg class="listings__arrow-forward " xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" fill="#000000"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg>
                     </div>
                 </div>
             </div>
@@ -303,10 +306,10 @@
                     <svg class="listings__arrow"xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg>
                 </div>
                 <div class="listings__scrolling-group">
-                    <div class="u-icon-box-small">
+                    <div class="u-icon-box-small arrow arrow-backward">
                         <svg class="listings__arrow-backward" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000000"><path d="M640-80 240-480l400-400 71 71-329 329 329 329-71 71Z"/></svg>
                     </div>
-                    <div class="u-icon-box-small">
+                    <div class="u-icon-box-small arrow arrow-forward">
                         <svg class="listings__arrow-forward" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" fill="#000000"><path d="m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z"/></svg>
                     </div>
                 </div>
@@ -480,6 +483,7 @@
                         <li class="footer-menu__item"><a href="#" class="footer-menu__link">Góry</a></li>
                         <li class="footer-menu__item"><a href="#" class="footer-menu__link">Plener</a></li>
                         <li class="footer-menu__item"><a href="#" class="footer-menu__link">Sposoby spędzania czasu</a></li>
+                        <span class="footer-menu__indicator"></span>
                     </ul>
                 </nav>
 

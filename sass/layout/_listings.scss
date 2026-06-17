@@ -1,3 +1,6 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
 .listings {
 
     padding-bottom: 2rem;
@@ -16,7 +19,7 @@
     }
 
     &__arrow {
-        @include iconSize;
+        @include m.iconSize;
 
         &-backward, &-forward {
             width: 1.2rem;

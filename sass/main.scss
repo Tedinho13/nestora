@@ -1,18 +1,10 @@
-@import '../sass/abstracts/mixins';
-@import '../sass/abstracts/_variables';
+@use '../sass/abstracts/mixins' as m;
+@use '../sass/abstracts/variables' as v;
 
-@import '../sass/base/_reset';
-@import '../sass/base/_typography';
+@use '../sass/base/_reset' as *;
+@use '../sass/base/_typography' as *;
 
-@import '../sass/components/card';
-@import '../sass/components/category-nav';
-@import '../sass/components//destination';
-@import '../sass/components/footer-menu';
-@import '../sass/components/search-input';
-@import '../sass/components/services';
+@use '../sass/components/' as *;
+@use '../sass/layout/' as *;
 
-@import '../sass/layout/_header';
-@import '../sass/layout/listings';
-@import '../sass/layout/footer';
-
-@import '../sass/utilities/icon-box';
+@use '../sass/utilities/icon-box' as *;

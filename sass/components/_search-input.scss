@@ -1,7 +1,10 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
 .search-field {
     position: relative;
     display: flex;
-    @include boxShadow;
+    @include m.boxShadow;
     overflow: hidden;
     border-radius: 15px;
 
@@ -22,9 +25,13 @@
 
     &:focus {
         outline:none;
-        @include borderFocus;
+        @include m.borderFocus;
         border-radius: 15px;
     }
+    }
+
+    &__input:focus + &__icon {
+        right: 1.5rem;
     }
 
     &__icon {
@@ -32,5 +39,6 @@
     top: 50%;
     transform: translateY(-50%);
     right: 2rem;
+    transition: .3s;
     }
 }

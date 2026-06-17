@@ -1,7 +1,11 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
 .footer-menu {
-    
+
 
     &__list {
+    position: relative;
     display: flex;
     scroll-snap-type: x mandatory;
     overflow-x: auto;
@@ -11,7 +15,7 @@
     flex-wrap: nowrap;
     margin-top: 2rem;
     margin-bottom: 2rem;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid v.$gray-color;
     }
 
     &__item {
@@ -24,17 +28,19 @@
         padding: 0.6rem 0;
         font-size: 1.4rem;
         text-decoration: none;
-        color: $text-color-1;
+        color: v.$text-color-1;
 
         @media(min-width: 1024px) {
         font-size: 1rem;
         }
+    }
 
-        &--active {
-            font-weight: bold;
-            color: #000;
-            border-bottom: 2px solid #000;
-        }
+    &__indicator {
+        position: absolute;
+        height: 3px;
+        bottom: 0;
+        background-color: v.$darker-gray;
+        transition: left 0.3s ease, width 0.3s ease;
     }
 
 
