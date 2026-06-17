@@ -30,6 +30,10 @@
         text-decoration: none;
         color: v.$text-color-1;
 
+         &--active {
+            color: v.$black-color;
+        }
+
         @media(min-width: 1024px) {
         font-size: 1rem;
         }
