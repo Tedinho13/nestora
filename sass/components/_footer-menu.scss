@@ -1,0 +1,41 @@
+.footer-menu {
+    
+
+    &__list {
+    display: flex;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 1rem;
+    list-style: none;
+    flex-wrap: nowrap;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #ccc;
+    }
+
+    &__item {
+        flex-shrink: 0;
+        scroll-snap-align: start;
+    }
+
+    &__link {
+        display: inline-block;
+        padding: 0.6rem 0;
+        font-size: 1.4rem;
+        text-decoration: none;
+        color: $text-color-1;
+
+        @media(min-width: 1024px) {
+        font-size: 1rem;
+        }
+
+        &--active {
+            font-weight: bold;
+            color: #000;
+            border-bottom: 2px solid #000;
+        }
+    }
+
+
+}

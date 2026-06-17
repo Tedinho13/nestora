@@ -1,0 +1,33 @@
+.destination {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0, 1fr);
+    // grid-template-columns: repeat(2, 1fr);
+    column-gap: .6rem;
+    row-gap: 1.2rem;
+
+    @media(min-width: 1024px) {
+        grid-template-columns: minmax(0,1fr) minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    &__place {
+        font-weight: bold;
+        color: $black-color;
+        font-size: 1.4rem;
+
+        @media(min-width: 1024px) {
+        font-size: 1rem;
+        }
+    }
+
+    &__meta {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        color: $text-color-1;
+        font-size: 1.4rem;
+
+        @media(min-width: 1024px) {
+        font-size: 1rem;
+        }
+    }
+}
