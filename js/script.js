@@ -1,24 +1,17 @@
-const navLinks = document.querySelectorAll(".category-nav__link");
-const indicator = document.querySelector(".category-nav__indicator");
-const navList = document.querySelector(".category-nav__list");
-
 const listingsSection = document.querySelectorAll(".listings__section");
 
 const swipeCarousel = (e, listingGroup) => {
   const listingGroupWidth = listingGroup.clientWidth;
   const classList = e.currentTarget.classList;
-  console.log(classList);
 
   if (classList.contains("arrow-backward")) {
     listingGroup.scrollBy({ left: -listingGroupWidth, behavior: "smooth" });
-    console.log("lewo");
   }
   if (classList.contains("arrow-forward")) {
     listingGroup.scrollBy({
       left: listingGroupWidth,
       behavior: "smooth",
     });
-    console.log("prawo");
   }
 };
 
@@ -31,7 +24,7 @@ listingsSection.forEach((section) => {
   );
 });
 
-// NAV MENU INDICATOR
+// INDICATORS MENUS
 
 function setupTabIndicator(
   linksSelector,
